@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Lensight</string>
+    <string name="brand_badge">LENSIGHT</string>
+    <string name="permission_title">Point. Focus. Recognize.</string>
+    <string name="permission_subtitle">Grant camera access to identify everyday objects, plants, gadgets, and scenes in real time.</string>
+    <string name="permission_grant_button">Enable Camera Vision</string>
+    <string name="permission_open_settings">Open App Settings</string>
+    <string name="permission_denied_note">Camera access is disabled in system settings. Enable it in Settings or analyze a photo from your library.</string>
+    <string name="pick_photo_button">Analyze Photo</string>
+    <string name="live_scan_on">LIVE EYE</string>
+    <string name="live_scan_paused">PAUSED</string>
+    <string name="scanning_status">Scanning frame…</string>
+    <string name="analyzing_photo_status">Analyzing image…</string>
+    <string name="ready_status">Aim at any object</string>
+    <string name="shutter_button_desc">Identify objects now</string>
+    <string name="toggle_auto_scan_desc">Toggle live auto-scan</string>
+    <string name="toggle_flash_desc">Toggle camera torch</string>
+    <string name="switch_camera_desc">Switch front or rear camera</string>
+    <string name="pick_photo_desc">Recognize objects from photo library</string>
+    <string name="open_history_desc">Open scan history</string>
+    <string name="speak_result_desc">Read recognized object aloud</string>
+    <string name="stop_speaking_desc">Stop speech playback</string>
+    <string name="ask_ai_placeholder">Ask about this object…</string>
+    <string name="ask_ai_send_desc">Send question about recognized object</string>
+    <string name="history_title">Scan Log</string>
+    <string name="history_empty_title">No Objects Logged Yet</string>
+    <string name="history_empty_subtitle">Point your camera at an object or analyze a photo to build your visual recognition log.</string>
+    <string name="history_clear_all">Clear All</string>
+    <string name="history_search_hint">Search objects or categories…</string>
+    <string name="back_button_desc">Navigate back</string>
+    <string name="delete_scan_desc">Delete scan entry</string>
+    <string name="no_objects_found">No distinct objects detected in frame. Try moving closer or improving lighting.</string>
+    <string name="retry_action">Retry</string>
+    <string name="close_photo_mode">Return to Live Camera</string>
+    <string name="view_details">Inspect</string>
+    <string name="detected_count_format">%d detected</string>
+</resources>
